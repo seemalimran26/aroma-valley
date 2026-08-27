@@ -1,0 +1,212 @@
+
+.hero.about {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+    padding: 40px 10%;
+    gap: 30px;
+    background: var(--bg-color);
+    overflow: hidden;
+    position: relative;
+}
+
+.hero.about .content {
+    flex: 1;
+    max-width: 600px;
+    text-align: justify;
+    opacity: 0;
+    animation: slideLeft 1.2s ease forwards;
+    animation-delay: 0.6s;
+}
+
+.hero.about .header__video {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    overflow: hidden;
+    border-radius: 15px;
+}
+
+.hero.about .header__video video {
+    width: 100%;
+    max-width: 500px;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    margin-top: 100px;
+    margin-left: 80px;
+}
+
+.hero.about .side-info {
+    position: absolute;
+    left: 60px;
+    bottom: 80px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.hero.about .side-info .line {
+    width: 1px;
+    height: 90px;
+    background-color: var(--btn-color);
+}
+
+.hero.about .side-info span {
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+    text-transform: uppercase;
+    font-size: 0.6rem;
+    letter-spacing: .2rem;
+    color: var(--btn-color);
+    font-weight: 500;
+}
+
+.hero.about .side-info i {
+    font-size: 1.8rem;
+    color: var(--btn-color);
+    cursor: pointer;
+    transition: transform .3s ease, color .3s ease;
+}
+
+.hero.about .side-info i:hover {
+    color: var(--hover-color);
+    transform: scale(1.2);
+}
+
+.about-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 40px;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.about-text {
+    flex: 1;
+    min-width: 300px;
+}
+
+.hero.about.header__video {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    border-radius: 15px;
+}
+
+.hero.about.header__video video {
+    width: 100%;
+    height: 400px;
+    margin-top: 100px;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.hero.about .header__video {
+    opacity: 0;
+    transform: translateX(100px);
+    animation: slideInRight 1.2s ease forwards;
+    animation-delay: 0.8s;
+
+}
+
+@keyframes slideInRight {
+    from {
+        opacity: 0;
+        transform: translateX(100px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.mission-image-quote {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    /* image starts from left */
+    gap: 60px;
+    padding: 100px 8%;
+    background-color: var(--bg-color);
+    position: relative;
+    z-index: 1;
+    flex-wrap: wrap;
+}
+
+/* Image section */
+.mission-image img {
+    width: 420px;
+    height: auto;
+    border-radius: 12px;
+    object-fit: cover;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.mission-image img:hover {
+    transform: scale(1.04);
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.3);
+}
+
+/* Quote section */
+.mission-quote {
+    flex: 1;
+    max-width: 500px;
+    color: #222;
+}
+
+.mission-quote h2 {
+    font-family: "Playfair Display", serif;
+    font-size: 2rem;
+    color: #ff4c68;
+    margin-bottom: 15px;
+}
+
+.mission-quote p {
+    font-family: "Montserrat", sans-serif;
+    font-size: 1.3rem;
+    font-style: italic;
+    line-height: 1.7;
+    color: #333;
+    border-left: 4px solid #ff4c68;
+    padding-left: 20px;
+    letter-spacing: 0.5px;
+    background: #fff;
+    border-radius: 8px;
+    padding: 25px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .mission-image-quote {
+        flex-direction: column;
+        text-align: center;
+        gap: 30px;
+        padding: 60px 5%;
+    }
+
+    .mission-image img {
+        width: 90%;
+    }
+
+    .mission-quote p {
+        border-left: none;
+        border-top: 3px solid #ff4c68;
+        padding-top: 15px;
+    }
+
+    .mission-quote h2 {
+        font-size: 1.7rem;
+    }
+}
